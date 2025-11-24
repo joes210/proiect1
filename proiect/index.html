@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job & Internship Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Job<span>Finder</span></div>
+        <ul class="nav-links">
+            <li><a href="#">Acasă</a></li>
+            <li><a href="#">Companii</a></li>
+            <li><a href="#" class="btn-nav">Postează un Job</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Găsește Jobul sau Internship-ul ideal</h1>
+        <p>Explorează oportunități de carieră în IT, Marketing, Design și altele.</p>
+        
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Caută după titlu (ex: Frontend, Marketing)...">
+            <select id="category-filter">
+                <option value="all">Toate Tipurile</option>
+                <option value="Full Time">Full Time</option>
+                <option value="Internship">Internship</option>
+                <option value="Part Time">Part Time</option>
+            </select>
+            <button id="search-btn">Caută</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Joburi Recente</h2>
+        <div class="jobs-grid" id="jobs-container">
+            </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 JobFinder. Toate drepturile rezervate.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
